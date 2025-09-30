@@ -19,7 +19,7 @@ npm start <METODO> <ENDPOINT> [ARGUMENTOS...]
 Para traer la lista completa de productos.
 
 ```zsh
-npm run start GET products
+npm start GET products
 ```
 
 #### 2. Obtener un producto específico por su ID (GET)
@@ -27,7 +27,7 @@ npm run start GET products
 Para ver los detalles de un solo producto, pasale su ID en el endpoint.
 
 ```zsh
-npm run start GET products/1
+npm start GET products/1
 ```
 
 #### 3. Crear un nuevo producto (POST)
@@ -35,7 +35,7 @@ npm run start GET products/1
 Para agregar un producto nuevo. Es obligatorio pasar el título, el precio y la categoría como argumentos.
 
 ```zsh
-npm run start POST products "Nombre del artículo" 2999.99 "Categoría a la que pertenece"
+npm start POST products "Nombre del artículo" 2999.99 "Categoría a la que pertenece"
 ```
 
 #### 4. Eliminar un producto por su ID (DELETE)
@@ -43,7 +43,7 @@ npm run start POST products "Nombre del artículo" 2999.99 "Categoría a la que 
 Para simular la eliminación de un producto.
 
 ```zsh
-npm run start DELETE products/6
+npm start DELETE products/6
 ```
 
 
