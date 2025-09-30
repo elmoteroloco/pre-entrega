@@ -43,9 +43,9 @@ const main = async () => {
                 const [title, price, category] = data
 
                 const newProduct = {
-                    title: "Test de BackEnd",
+                    title,
                     price: parseFloat(price),
-                    category: "test",
+                    category,
                     description: "lorem ipsum set",
                     image: "https://i.pravatar.cc",
                 }
