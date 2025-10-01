@@ -20,6 +20,19 @@ const main = async () => {
             //para Todos los Productos (npm run start GET products) o para Producto Específico por Id
             // (npm run start GET products/<productId>)
             case "GET": {
+                if (endpoint.startsWith("products/")) {
+                    const parts = endpoint.split("/")
+                    const productId = parts[1]
+
+                    if (parts.length !== 2 || isNaN(productId) || productId.trim() === "") {
+                        console.error(
+                            "Error: Formato de endpoint incorrecto. Debe ser 'products/<id>' y el ID debe ser un número.",
+                        )
+                        console.log("Ejemplo de uso: npm start GET products/1")
+                        return
+                    }
+                }
+
                 const response = await fetch(url)
                 //Validación de errores de servidor mediante "!response" (respuestas correctas de códigos 200 al 299)
                 if (!response.ok) {
